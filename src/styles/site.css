@@ -612,3 +612,11 @@ body.no-scroll { overflow: hidden; }
 .map-facade__in svg { color: var(--maroon); }
 .map-facade__in p { font-size: 20px; font-weight: 600; }
 .map-facade__actions { display: flex; flex-wrap: wrap; gap: 20px 28px; align-items: center; justify-content: center; margin-top: 6px; }
+
+/* shown by ErrorBoundary instead of a blank page */
+.crash { min-height: 100vh; background: var(--ink); color: #fff; display: grid; place-content: center; justify-items: center; gap: 20px; padding: 32px 20px; text-align: center; }
+.crash__logo { width: 200px; height: auto; }
+.crash__title { font-size: 1.15rem; }
+.crash__btn { background: var(--maroon-bright); color: #fff; border: 0; padding: 12px 28px; font: inherit; font-weight: 600; cursor: pointer; }
+.crash__note { font-size: 0.9rem; opacity: 0.75; max-width: 34ch; }
+.crash__note a { color: inherit; text-decoration: underline; }

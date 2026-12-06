@@ -54,9 +54,27 @@
   <!-- Geo -->
   <meta name="geo.region" content="IN-KA" />
   <meta name="geo.placename" content="Shivamogga" />
+  <style>
+    .boot { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 24px; text-align: center; color: #fff; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+    .boot img { width: 200px; height: auto; }
+    .boot__msg { opacity: 0.7; }
+    .boot__help { max-width: 36ch; font-size: 14px; line-height: 1.5; opacity: 0; animation: boot-show 0.4s ease 8s forwards; }
+    .boot__help a { color: #fff; }
+    @keyframes boot-show { to { opacity: 0.8; } }
+  </style>
 </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Replaced by the app as soon as it starts. If the app can't run on this
+           browser, visitors see this instead of a blank screen. -->
+      <div class="boot">
+        <img src="/brand/logo-white.png" alt="Aarnav Structura" width="200" />
+        <p class="boot__msg">Loading&hellip;</p>
+        <p class="boot__help">Taking too long? Please update your browser or open this site in Chrome.<br />
+          Call <a href="tel:+917760376348">+91 77603 76348</a> &middot;
+          <a href="mailto:aarnav.structura@gmail.com">aarnav.structura@gmail.com</a></p>
+      </div>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

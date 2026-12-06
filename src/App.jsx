@@ -5,6 +5,7 @@ import { SiteContentProvider, useSite } from "./content/SiteContent";
 import { trackPageview } from "./services/api";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
+import ErrorBoundary from "./components/ErrorBoundary";
 import { EASE } from "./components/primitives";
 import { Home, About, WhatWeDo, Projects, ProjectDetail, GalleryPage, Team, Contact, NotFound } from "./pages/pages";
 
@@ -77,10 +78,12 @@ function Routed() {
 
 export default function App() {
   return (
-    <SiteContentProvider>
-      <BrowserRouter>
-        <Routed />
-      </BrowserRouter>
-    </SiteContentProvider>
+    <ErrorBoundary>
+      <SiteContentProvider>
+        <BrowserRouter>
+          <Routed />
+        </BrowserRouter>
+      </SiteContentProvider>
+    </ErrorBoundary>
   );
 }
