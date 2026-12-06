@@ -54,12 +54,14 @@
   <!-- Geo -->
   <meta name="geo.region" content="IN-KA" />
   <meta name="geo.placename" content="Shivamogga" />
+  <script src="/boot.js"></script>
   <style>
     .boot { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 24px; text-align: center; color: #fff; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
     .boot img { width: 200px; height: auto; }
     .boot__msg { opacity: 0.7; }
-    .boot__help { max-width: 36ch; font-size: 14px; line-height: 1.5; opacity: 0; animation: boot-show 0.4s ease 8s forwards; }
+    .boot__help { max-width: 36ch; font-size: 14px; line-height: 1.5; opacity: 0; animation: boot-show 0.4s ease 10s forwards; }
     .boot__help a { color: #fff; }
+    .boot__diag { max-width: 92vw; white-space: pre-wrap; word-break: break-word; text-align: left; font: 12px/1.45 ui-monospace, monospace; background: rgba(255,255,255,0.08); padding: 12px; color: #ddd; }
     @keyframes boot-show { to { opacity: 0.8; } }
   </style>
 </head>
